@@ -46,5 +46,8 @@ app.listen(PORT, () => {
 });
 
 /*** Start the Scheduled Tasks ***/
+
+/*
 const ScheduledTasks = require("./services/scheduledTasks");
 ScheduledTasks();
+*/

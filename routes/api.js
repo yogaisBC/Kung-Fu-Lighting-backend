@@ -57,6 +57,7 @@ apiRouter.get("/get-devices-and-effects", async (request, response) => {
 
 /************ Scrape **********/
 
+/*
 apiRouter.get("/api/scrape-pushshift", async (request, response) => {
   const inserted = await ScrapePushShiftToKFL();
   console.log(`Scraped ${inserted.length} new posts`);
@@ -91,5 +92,7 @@ apiRouter.get("/api/refresh-redditposts", async (request, response) => {
   console.log(`Refreshed ${result} Redditposts`);
   response.json(result);
 });
+
+*/
 
 module.exports = apiRouter;
